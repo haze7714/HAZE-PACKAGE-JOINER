@@ -6,7 +6,7 @@ together into one installable `.pkg` and checks the result. It works for any gam
 
 ## Download
 
-Get `HAZE-Package-Joiner-1.0.0-win-x64.zip` from the [Releases](../../releases) page, unzip it
+**[Download HAZE Package Joiner 1.0.0](https://github.com/haze7714/HAZE-PACKAGE-JOINER/releases/download/v1.0.0/HAZE-Package-Joiner-1.0.0-win-x64.zip)** (also in this repo as `HAZE-Package-Joiner-1.0.0-win-x64.zip`, and on the [Releases](../../releases) page). Unzip it
 and run `HazePackageJoiner.exe`. Nothing needs to be installed. It runs on 64-bit Windows 10 and 11.
 
 ## How to use it
